@@ -100,15 +100,6 @@ export default async function AmbassadorMessagePage({ params }: PageProps) {
                 <div className="pt-1">
                   <p className="text-lg md:text-xl font-bold">{t("closing")}</p>
                 </div>
-
-                <div className="mt-12 pt-8 border-t border-border">
-                  <p className="text-base md:text-lg font-bold text-foreground">
-                    {t("ambassadorName")}
-                  </p>
-                  <p className="text-sm md:text-base text-muted-foreground mt-2">
-                    {t("ambassadorPosition")}
-                  </p>
-                </div>
               </div>
             </article>
           </div>
